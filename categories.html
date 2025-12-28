@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vira Store - Categories</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class = "page2">
+
+   <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo">
+        <img src="images/logo.png" alt="Vira Logo">
+        <span>Vira Store</span>
+      </div>
+      <nav class="nav-left">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="categories.html" class="nav-btn">Categories</a>
+      </nav>
+    </div>
+
+    <div class="search-wrapper">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input id="searchBox" type="text" placeholder="Search accessories...">
+      <ul id="suggestions" class="suggestions"></ul>
+    </div>
+
+    <div class="header-right">
+      <button id="watchIcon" class="icon-btn"><i class="fa-regular fa-heart"></i><span id="watchCount" class="badge">0</span></button>
+      <button id="cartIcon" class="icon-btn"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount" class="badge">0</span></button>
+    </div>
+  </header>
+
+    <section class="categories-section">
+        <h1 class="categories-h1">Vira Store</h1>
+        <div class="category-grid">
+            <a class="category-card" href="dresses.html">
+                <div class="icon-circle"><i class="fa-solid fa-shirt"></i></div>
+                <p>Dresses</p>
+            </a>
+            <a class="category-card" href="sunglasses.html">
+                <div class="icon-circle"><i class="fa-solid fa-glasses"></i></div>
+                <p>Sunglasses</p>
+            </a>
+            <a class="category-card" href="watches.html">
+                <div class="icon-circle"><i class="fa-regular fa-clock"></i></div>
+                <p>Watches</p>
+            </a>
+            <a class="category-card" href="bags.html">
+                <div class="icon-circle"><i class="fa-solid fa-bag-shopping"></i></div>
+                <p>Bags</p>
+             </a>
+            <a class="category-card" href="footwear.html">
+                <div class="icon-circle"><i class="fa-solid fa-person-walking"></i></div>
+                <p>Footwear</p>
+            </a>
+            <a class="category-card" href="belts.html">
+                <div class="icon-circle"><i class="fa-solid fa-grip-lines"></i></div>
+                <p>Belts</p>
+            </a>
+        </div>
+    </section>
+</body>
+</html>

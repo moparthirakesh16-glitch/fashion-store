@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dresses - Vira Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dresses-page">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo">
+        <img src="images/logo.png" alt="Vira Logo">
+        <span>Vira Store</span>
+      </div>
+      <nav class="nav-left">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="categories.html" class="nav-btn">Categories</a>
+      </nav>
+    </div>
+
+    <div class="search-wrapper">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input id="searchBox" type="text" placeholder="Search accessories...">
+      <ul id="suggestions" class="suggestions"></ul>
+    </div>
+
+    <div class="header-right">
+      <button id="watchIcon" class="icon-btn"><i class="fa-regular fa-heart"></i><span id="watchCount" class="badge">0</span></button>
+      <button id="cartIcon" class="icon-btn"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount" class="badge">0</span></button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="dresses-section">
+    <h1 class="dresses-h1">Dresses</h1>
+
+    <div class="dresses-products-grid" id="productsGrid">
+      <!-- Product 1 -->
+      <article class="dresses-product-card" data-id="d1">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses1.jpeg" alt="Dress 1">
+        <div class="dresses-info">
+          <h3>Summer Maxi Dress</h3>
+          <p class="price">₹2,499</p>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="dresses-product-card" data-id="d2">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses2.jpeg" alt="Dress 2">
+        <div class="dresses-info">
+          <h3>Evening Gown</h3>
+          <p class="price">₹3,999</p>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="dresses-product-card" data-id="d3">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses3.jpeg" alt="Dress 3">
+        <div class="dresses-info">
+          <h3>Casual Midi Dress</h3>
+          <p class="price">₹1,899</p>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="dresses-product-card" data-id="d4">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses4.jpeg" alt="Dress 4">
+        <div class="dresses-info">
+          <h3>Printed Wrap Dress</h3>
+          <p class="price">₹2,199</p>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="dresses-product-card" data-id="d5">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses5.jpeg" alt="Dress 5">
+        <div class="dresses-info">
+          <h3>Boho Long Dress</h3>
+          <p class="price">₹2,799</p>
+        </div>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="dresses-product-card" data-id="d6">
+        <div class="card-actions">
+          <button class="card-action-btn heart"><i class="fa-regular fa-heart"></i></button>
+          <button class="card-action-btn cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        <img src="dresses/dresses6.jpeg" alt="Dress 6">
+        <div class="dresses-info">
+          <h3>Party Bodycon Dress</h3>
+          <p class="price">₹3,299</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

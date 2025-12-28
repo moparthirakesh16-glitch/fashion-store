@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vira Store</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* RESET */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0f0f1a, #1a1a2e, #0f3460);
+      background-size: 400% 400%;
+      animation: bgMove 12s infinite alternate;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    /* HEADER */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 50px;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .header-left { display: flex; align-items: center; gap: 25px; }
+    .logo img { height: 40px; margin-right: 10px; vertical-align: middle; }
+    .logo span { font-weight: 700; font-size: 20px; letter-spacing: 1px; }
+    .nav-left a {
+      color: #eee; text-decoration: none; margin: 0 12px;
+      font-weight: 500; transition: color 0.3s ease;
+    }
+    .nav-left a:hover { color: #ff9cda; }
+
+    /* SEARCH */
+    .search-wrapper {
+      position: relative;
+      flex: 1;
+      margin: 0 30px;
+      max-width: 400px;
+    }
+    .search-icon {
+      position: absolute; top: 50%; left: 12px; transform: translateY(-50%);
+      color: #aaa;
+    }
+    #searchBox {
+      width: 100%; padding: 10px 12px 10px 35px;
+      border-radius: 25px; border: none;
+      outline: none; font-size: 14px;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+    }
+    #searchBox::placeholder { color: #ccc; }
+
+    /* ICONS */
+    .header-right { display: flex; align-items: center; gap: 15px; }
+    .icon-btn {
+      background: none; border: none; cursor: pointer;
+      font-size: 20px; color: #fff; position: relative;
+      transition: transform 0.3s ease;
+    }
+    .icon-btn:hover { transform: scale(1.2); }
+    .badge {
+      background: #ff4da6;
+      color: #fff; font-size: 12px; font-weight: bold;
+      border-radius: 50%; padding: 2px 6px;
+      position: absolute; top: -6px; right: -8px;
+    }
+
+    /* HERO */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 90vh;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(circle, rgba(255,0,150,0.4), transparent 60%);
+      animation: glowRotate 20s linear infinite;
+    }
+    @keyframes glowRotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      animation: fadeInUp 2s ease;
+    }
+    .hero-logo {
+      height: 100px; margin-bottom: 20px;
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .hero h2 { font-size: 24px; font-weight: 400; color: #eee; }
+    .hero h1 {
+      font-size: 58px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ff4da6, #ffa64d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 10px 0;
+    }
+    .hero p {
+      font-size: 18px; margin-bottom: 25px;
+      color: #ccc; font-style: italic;
+    }
+    .shop-btn {
+      display: inline-block;
+      padding: 14px 40px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      background: linear-gradient(135deg, #ff4da6, #ffa64d);
+      color: #fff;
+      box-shadow: 0 8px 25px rgba(255,77,166,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .shop-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 30px rgba(255,77,166,0.7);
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo">
+        <img src="images/logo.png" alt="Vira Logo">
+        <span>Vira Store</span>
+      </div>
+      <nav class="nav-left">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="categories.html" class="nav-btn">Categories</a>
+      </nav>
+    </div>
+
+    <div class="search-wrapper">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input id="searchBox" type="text" placeholder="Search accessories...">
+    </div>
+
+    <div class="header-right">
+      <button id="watchIcon" class="icon-btn"><i class="fa-regular fa-heart"></i><span id="watchCount" class="badge">0</span></button>
+      <button id="cartIcon" class="icon-btn"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount" class="badge">0</span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <img src="images/logo.png" alt="Veloura Logo" class="hero-logo">
+      <h2>Welcome to</h2>
+      <h1>Vira Store</h1>
+      <p>“where every accessory unveils your story”</p>
+      <a href="categories.html" class="shop-btn">Shop Now</a>
+    </div>
+  </section>
+</body>
+</html>
